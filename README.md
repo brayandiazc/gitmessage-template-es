@@ -134,6 +134,19 @@ cp .gitmessage ~
 git config --global commit.template ~/.gitmessage
 ```
 
+## Contribuir
+
+Las contribuciones son bienvenidas. Antes de empezar, revisa:
+
+- [Guía de Contribución](CONTRIBUTING.md) — flujo de trabajo y formato de commits.
+- [Código de Conducta](CODE_OF_CONDUCT.md)
+- [Política de Seguridad](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+
+## Documentación
+
+Documentación de apoyo en [`docs/`](docs/README.md): [roadmap](docs/product/roadmap.md) y [decisiones (ADRs)](docs/decisions/README.md).
+
 ## Autor
 
 - [Brayan Diaz C](https://github.com/brayandiazc)
