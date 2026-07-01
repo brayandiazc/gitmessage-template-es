@@ -1,0 +1,6 @@
+title: Plantilla de Mensajes Git
+description: >-
+  Plantilla de mensajes de commit para Git en español, basada en
+  Conventional Commits, con guía y buenas prácticas.
+theme: jekyll-theme-cayman
+show_downloads: true
