@@ -1,20 +1,46 @@
-# Título (máx. 50 caracteres): <tipo>: <asunto>
-# Ejemplo: fix: corrige error al iniciar sesión
+# Título (máx. 50 caracteres)
+# Resume el cambio en modo imperativo y en minúscula.
+# Formato: <tipo>(<ámbito opcional>): <asunto>
+# Ejemplo: fix(login): corrige el error al iniciar sesión
+# Si rompe compatibilidad, añade "!" tras el tipo: feat!: elimina la API v1
 
-# Cuerpo: explica qué se hizo y por qué (no cómo).
-# Máx. 72 caracteres por línea. Deja una línea en blanco entre párrafos.
+# Cuerpo (máx. 72 caracteres por línea)
+# Explica *qué* cambió y *por qué* (no cómo).
+# Separa los párrafos con una línea en blanco.
 
+# Ejemplo:
+#
+# El método de autenticación anterior no cumplía los nuevos
+# requisitos de seguridad, y algunos usuarios no podían entrar.
+#
 # - Usa viñetas para listar cambios
-# - Prefiere "-" o "*", seguidos de un espacio
+# - Prefiere "-" seguido de un espacio
+# - Deja una línea en blanco entre grupos de ideas
 
-# Referencia (opcional)
+# Issue relacionada (opcional)
 # Closes #123
 
-# Notas (opcional)
+# Cambio incompatible (opcional, junto con el "!" del título)
+# BREAKING CHANGE: el endpoint /api/v1 ya no existe; usa /api/v2
+
+# Nota (opcional)
+# Ejemplo:
 # - Ejecutar `rake db:migrate`
+# - Revisar el token en las variables de entorno
 
-# Coautoría (opcional)
-# Coautor: Nombre Apellido <correo@ejemplo.com>
+# Coautoría (opcional). Escríbela tal cual, en inglés:
+# GitHub solo la reconoce con esta forma exacta.
+# Co-authored-by: Nombre Apellido <usuario@users.noreply.github.com>
 
-# Tipos comunes:
-# feat, fix, refactor, style, docs, test, chore, perf, ci, build, revert, wip
+# Tipos de título:
+# feat: nueva funcionalidad
+# fix: corrección de un error
+# refactor: reorganiza el código sin cambiar su comportamiento
+# style: formato, sin cambios en la lógica
+# docs: documentación
+# test: añade o mejora pruebas
+# chore: mantenimiento general o tareas auxiliares
+# perf: mejora de rendimiento
+# ci: configuración de integración continua
+# build: sistema de construcción o dependencias
+# revert: revierte un commit anterior

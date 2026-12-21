@@ -6,7 +6,7 @@ Este repositorio contiene una plantilla de mensajes Git diseñada para ayudar a 
 
 1. Separa el título de la descripción usando una línea en blanco.
 2. El título no debe contener más de 50 caracteres.
-3. Capitaliza la primera palabra del título.
+3. Escribe el asunto en minúscula, después del tipo (`feat: añadir…`).
 4. No termines el título con un punto.
 5. Usa el modo imperativo en la línea del título.
 6. La descripción no debe contener más de 72 caracteres por línea.
@@ -25,8 +25,10 @@ Este repositorio contiene una plantilla de mensajes Git diseñada para ayudar a 
 - **ci**: Cambios en los archivos y scripts de configuración de CI (por ejemplo, GitHub Actions, CircleCI)
 - **build**: Cambios que afectan el sistema de construcción o dependencias externas (por ejemplo, gulp, broccoli, npm)
 - **revert**: Revierte un commit anterior
-- **wip**: Trabajo en progreso; para commits intermedios para mantener los parches razonablemente dimensionados
-- **hack**: Solución temporal para avanzar; trata de evitarlo si es posible
+
+No uses `wip` ni `hack`: no son tipos de Conventional Commits, y dejan en el historial
+commits a medias. Si necesitas guardar algo sin terminar, hazlo en tu rama y
+reescríbelo antes de fusionar.
 
 ## Estructura del Commit
 
@@ -55,6 +57,18 @@ Esta corrección asegura que los usuarios puedan iniciar sesión
 sin errores y mejora la seguridad general de la aplicación.
 ```
 
+### Cambios incompatibles
+
+- **Propósito**: Avisar de que el cambio rompe algo para quien lo usa. En Conventional Commits es lo que hace subir la versión mayor.
+- **Formato**: `!` después del tipo en el título, y una línea `BREAKING CHANGE:` en el pie explicando qué se rompe y qué hacer.
+- **Ejemplo**:
+
+```bash
+feat!: eliminar la API v1
+
+BREAKING CHANGE: el endpoint /api/v1 ya no existe; usa /api/v2
+```
+
 ### Pie de Página (Opcional)
 
 - **Propósito**: Incluye cualquier información adicional, como números de problemas relacionados o referencias.
@@ -75,14 +89,14 @@ Nota:
 Instrucciones especiales, pasos de prueba, tareas rake, etc.
 ```
 
-### Coautor
+### Coautoría
 
 - **Propósito**: Incluye a todos los contribuyentes al final del mensaje del commit.
-- **Formato**: `Coautor: nombre <usuario@usuarios.noreply.github.com>`
+- **Formato**: `Co-authored-by: nombre <usuario@users.noreply.github.com>`. **Va en inglés y tal cual**: es una marca que GitHub lee, no texto. Si la traduces (`Coautor:`), GitHub no muestra a nadie como coautor.
 - **Ejemplo**:
 
 ```bash
-Coautor: John Doe <john.doe@example.com>
+Co-authored-by: John Doe <john.doe@example.com>
 ```
 
 ## Ejemplo de Mensaje de Commit
@@ -105,7 +119,7 @@ Nota:
 - Actualiza las variables de entorno con la clave secreta.
 - Aplica las migraciones de base de datos.
 
-Coautor: Jane Doe <jane.doe@example.com>
+Co-authored-by: Jane Doe <jane.doe@example.com>
 ```
 
 ## Cómo Usar la Plantilla
@@ -113,13 +127,13 @@ Coautor: Jane Doe <jane.doe@example.com>
 1. Clonar el Repositorio: Clona este repositorio en tu máquina local.
 
 ```bash
-git clone git@github.com:brayandiazc/template-gitmessage.git
+git clone https://github.com/brayandiazc/gitmessage-template-es.git
 ```
 
 2. Navegar al Directorio Raíz: Cambia al directorio donde clonaste el repositorio.
 
 ```bash
-cd template-gitmessage
+cd gitmessage-template-es
 ```
 
 3. Copiar el Archivo de Plantilla: Copia el archivo .gitmessage a tu directorio raíz.
