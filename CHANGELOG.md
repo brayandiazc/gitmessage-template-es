@@ -7,6 +7,25 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+### Fixed
+
+- **La coautoría se escribe `Co-authored-by:`**, en inglés. La plantilla enseñaba
+  `Coautor:`, que GitHub no reconoce: el coautor no aparecía en ningún sitio.
+- **El README clonaba `template-gitmessage`**, el nombre antiguo del repositorio.
+- **El asunto va en minúscula.** El consejo de capitalizarlo contradecía sus propios
+  ejemplos (`feat: añadir…`).
+
+### Changed
+
+- **`.gitmessage` al nivel de la versión en inglés**: ejemplo de cuerpo, ámbito opcional
+  y una línea por tipo.
+- **Cambios incompatibles explicados** (`feat!:` y `BREAKING CHANGE:`).
+
+### Removed
+
+- **Los tipos `wip` y `hack`.** No son de Conventional Commits y dejan commits a medias
+  en el historial.
+
 ### Added
 
 - Estructura de documentación adoptada desde `project-starter-template-es`:
