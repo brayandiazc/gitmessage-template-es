@@ -7,13 +7,13 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
-### Fixed
+## [1.1.0] - 2026-12-21
 
-- **La coautoría se escribe `Co-authored-by:`**, en inglés. La plantilla enseñaba
-  `Coautor:`, que GitHub no reconoce: el coautor no aparecía en ningún sitio.
-- **El README clonaba `template-gitmessage`**, el nombre antiguo del repositorio.
-- **El asunto va en minúscula.** El consejo de capitalizarlo contradecía sus propios
-  ejemplos (`feat: añadir…`).
+### Added
+
+- Estructura de documentación adoptada desde `project-starter-template-es`:
+  `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md`,
+  `.editorconfig`, `.gitignore`, plantillas de issues/PR y carpeta `docs/`.
 
 ### Changed
 
@@ -26,11 +26,13 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 - **Los tipos `wip` y `hack`.** No son de Conventional Commits y dejan commits a medias
   en el historial.
 
-### Added
+### Fixed
 
-- Estructura de documentación adoptada desde `project-starter-template-es`:
-  `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md`,
-  `.editorconfig`, `.gitignore`, plantillas de issues/PR y carpeta `docs/`.
+- **La coautoría se escribe `Co-authored-by:`**, en inglés. La plantilla enseñaba
+  `Coautor:`, que GitHub no reconoce: el coautor no aparecía en ningún sitio.
+- **El README clonaba `template-gitmessage`**, el nombre antiguo del repositorio.
+- **El asunto va en minúscula.** El consejo de capitalizarlo contradecía sus propios
+  ejemplos (`feat: añadir…`).
 
 ## [1.0.0] - 2026-07-01
 
@@ -43,6 +45,7 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 <!--
 Enlaces de comparación entre versiones:
-[Unreleased]: https://github.com/brayandiazc/gitmessage-template-es/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/brayandiazc/gitmessage-template-es/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/brayandiazc/gitmessage-template-es/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/brayandiazc/gitmessage-template-es/releases/tag/v1.0.0
 -->
